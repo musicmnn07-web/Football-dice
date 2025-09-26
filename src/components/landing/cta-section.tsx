@@ -9,7 +9,7 @@ export function CtaSection() {
           ¿Listo para Tomar las Decisiones?
         </h2>
         <p className="mt-4 max-w-xl mx-auto text-muted-foreground md:text-lg">
-          Descarga Redzone Rendezvous hoy y comienza tu viaje para convertirte en una leyenda del fútbol americano.
+          Descarga Football Dice hoy y comienza tu viaje para convertirte en una leyenda del fútbol americano.
         </p>
         <div className="mt-8 flex justify-center">
           <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">

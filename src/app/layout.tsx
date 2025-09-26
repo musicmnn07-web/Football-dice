@@ -7,7 +7,7 @@ import { Footer } from '@/components/layout/footer';
 import { RecommendationWidget } from '@/components/ai/recommendation-widget';
 
 export const metadata: Metadata = {
-  title: 'Redzone Rendezvous',
+  title: 'Football Dice',
   description:
     'La aplicación complementaria definitiva para la estrategia y diversión del fútbol americano. ¡Sumérgete en el juego como nunca antes!',
 };

@@ -1,7 +1,7 @@
 'use server';
 
 /**
- * @fileOverview Provides personalized recommendations for Redzone Rendezvous app sections based on user browsing history.
+ * @fileOverview Provides personalized recommendations for Football Dice app sections based on user browsing history.
  *
  * - getPersonalizedRecommendations - A function that returns personalized recommendations.
  * - PersonalizedRecommendationsInput - The input type for the getPersonalizedRecommendations function.
@@ -39,7 +39,7 @@ const prompt = ai.definePrompt({
   name: 'personalizedRecommendationsPrompt',
   input: {schema: PersonalizedRecommendationsInputSchema},
   output: {schema: PersonalizedRecommendationsOutputSchema},
-  prompt: `Eres un asistente de IA diseñado para proporcionar recomendaciones personalizadas para el sitio web de la aplicación Redzone Rendezvous.
+  prompt: `Eres un asistente de IA diseñado para proporcionar recomendaciones personalizadas para el sitio web de la aplicación Football Dice.
 
   Basándote en el historial de navegación del usuario, identifica secciones, advertencias e información que el usuario podría haberse perdido o que encontraría relevante.
 

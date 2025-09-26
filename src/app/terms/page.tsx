@@ -20,7 +20,7 @@ export default function TermsOfServicePage() {
               1. Aceptación de los Términos
             </h3>
             <p>
-              Al acceder o utilizar la aplicación Redzone Rendezvous (el "Servicio"), aceptas estar sujeto a estos Términos de Servicio ("Términos"). Si no estás de acuerdo con alguna parte de los términos, no podrás acceder al Servicio.
+              Al acceder o utilizar la aplicación Football Dice (el "Servicio"), aceptas estar sujeto a estos Términos de Servicio ("Términos"). Si no estás de acuerdo con alguna parte de los términos, no podrás acceder al Servicio.
             </p>
           </div>
           <div className="space-y-2">

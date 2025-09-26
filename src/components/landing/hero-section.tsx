@@ -26,7 +26,7 @@ export function HeroSection() {
               Domina el Campo de Juego
             </h1>
             <p className="mt-4 max-w-xl mx-auto text-lg text-muted-foreground md:text-xl">
-              Redzone Rendezvous es tu libro de jugadas definitivo. Combina estrategia,
+              Football Dice es tu libro de jugadas definitivo. Combina estrategia,
               suerte y habilidad para superar a tus oponentes y llevar a tu equipo a
               la gloria.
             </p>

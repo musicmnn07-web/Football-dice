@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "Una toma dramática de un estadio de fútbol americano por la noche bajo luces brillantes.",
-      "imageUrl": "https://images.unsplash.com/photo-1508100134119-f93388e60d95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmb290YmFsbCUyMHN0YWRpdW18ZW58MHx8fHwxNzU4ODU4NDU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "estadio futbol"
+      "description": "Una imagen con balones de fútbol, dados y monedas con relámpagos rojos y azules en el fondo. El texto 'Football Dice' está en la parte inferior.",
+      "imageUrl": "https://storage.googleapis.com/project-spark-b248d.appspot.com/static/forefront/examples/football-dice/734d284f-e25f-460d-bb27-99e59d9c84e8.png",
+      "imageHint": "dado futbol"
     },
     {
       "id": "screenshot1",

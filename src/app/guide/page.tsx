@@ -12,7 +12,7 @@ export default function GuidePage() {
             </div>
           <CardTitle className="text-4xl font-headline">Guía de Usuario</CardTitle>
           <CardDescription>
-            Tu manual oficial para dominar Redzone Rendezvous.
+            Tu manual oficial para dominar Football Dice.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -20,7 +20,7 @@ export default function GuidePage() {
             <AccordionItem value="item-1">
               <AccordionTrigger className="text-lg font-headline">Para Empezar</AccordionTrigger>
               <AccordionContent className="text-muted-foreground">
-                ¡Bienvenido a Redzone Rendezvous! Tu primer paso es crear tu equipo y personalizar tu perfil de entrenador. Desde el menú principal, selecciona 'Mi Equipo' para elegir tu logo, colores y lista inicial de jugadores. ¡No te preocupes, puedes hacer cambios más tarde!
+                ¡Bienvenido a Football Dice! Tu primer paso es crear tu equipo y personalizar tu perfil de entrenador. Desde el menú principal, selecciona 'Mi Equipo' para elegir tu logo, colores y lista inicial de jugadores. ¡No te preocupes, puedes hacer cambios más tarde!
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value="item-2">

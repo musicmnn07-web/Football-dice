@@ -20,7 +20,7 @@ export default function PrivacyPolicyPage() {
               Introducción
             </h3>
             <p>
-              Redzone Rendezvous ("nosotros", "nuestro" o "nos") se compromete a proteger tu privacidad. Esta Política de Privacidad explica cómo recopilamos, usamos, divulgamos y salvaguardamos tu información cuando usas nuestra aplicación móvil.
+              Football Dice ("nosotros", "nuestro" o "nos") se compromete a proteger tu privacidad. Esta Política de Privacidad explica cómo recopilamos, usamos, divulgamos y salvaguardamos tu información cuando usas nuestra aplicación móvil.
             </p>
           </div>
           <div className="space-y-2">
@@ -59,7 +59,7 @@ export default function PrivacyPolicyPage() {
               Contáctanos
             </h3>
             <p>
-              Si tienes preguntas o comentarios sobre esta Política de Privacidad, por favor contáctanos en: privacy@redzonerendezvous.com
+              Si tienes preguntas o comentarios sobre esta Política de Privacidad, por favor contáctanos en: privacy@footballdice.com
             </p>
           </div>
         </CardContent>

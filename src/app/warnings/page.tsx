@@ -13,7 +13,7 @@ export default function WarningsPage() {
             Advertencias y Descargos de Responsabilidad Importantes
           </CardTitle>
           <CardDescription>
-            Por favor, lee la siguiente información cuidadosamente antes de usar Redzone Rendezvous.
+            Por favor, lee la siguiente información cuidadosamente antes de usar Football Dice.
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-6 text-muted-foreground">
@@ -30,7 +30,7 @@ export default function WarningsPage() {
               Adicción y Juego Responsable
             </h3>
             <p>
-              Nuestro juego está diseñado para ser atractivo, pero es importante jugar de manera responsable. Toma descansos regulares y no permitas que el juego interfiera con tus responsabilidades diarias. Si sientes que tus hábitos de juego se están volviendo problemáticos, busca ayuda de un profesional.
+              Nuestro juego está diseñado para ser atractivo, pero es importante jugar de manera responsable. Toma descansos regulares y no permitas que el juego interfiera con tus responsabilidades diarias. Si sientes que tus hábitos de juego se están voliendo problemáticos, busca ayuda de un profesional.
             </p>
           </div>
           <div className="space-y-2">
@@ -38,7 +38,7 @@ export default function WarningsPage() {
               Uso de Datos
             </h3>
             <p>
-              Redzone Rendezvous requiere una conexión a internet para el multijugador en línea y otras funciones. Esto puede consumir datos de tu plan móvil. Por favor, sé consciente de tu uso de datos, especialmente cuando no estés conectado a una red Wi-Fi.
+              Football Dice requiere una conexión a internet para el multijugador en línea y otras funciones. Esto puede consumir datos de tu plan móvil. Por favor, sé consciente de tu uso de datos, especialmente cuando no estés conectado a una red Wi-Fi.
             </p>
           </div>
           <div className="space-y-2">
