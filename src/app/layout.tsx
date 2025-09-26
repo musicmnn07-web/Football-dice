@@ -4,7 +4,6 @@ import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
-import { RecommendationWidget } from '@/components/ai/recommendation-widget';
 
 export const metadata: Metadata = {
   title: 'Football Dice',
@@ -41,7 +40,6 @@ export default function RootLayout({
           <main className="flex-1">{children}</main>
           <Footer />
         </div>
-        <RecommendationWidget />
         <Toaster />
       </body>
     </html>
