@@ -7,7 +7,7 @@ export function HeroSection() {
   const heroImage = PlaceHolderImages.find((p) => p.id === 'hero');
 
   return (
-    <section className="relative w-full h-[70vh] md:h-[80vh]">
+    <section className="relative w-full h-[70vh] md:h-[80vh] flex items-center justify-center">
       {heroImage && (
         <Image
           src={heroImage.imageUrl}
@@ -19,21 +19,22 @@ export function HeroSection() {
         />
       )}
       <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
-      <div className="absolute inset-0 flex items-center justify-center">
-        <div className="container px-4 text-center">
-          <div className="max-w-3xl mx-auto">
-            <h1 className="text-4xl font-headline tracking-tighter text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
-              Señales Ganadoras para Football Studio Dice
-            </h1>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground md:text-xl">
-              Nuestro bot analiza patrones y probabilidades 24/7 para darte las mejores señales y ayudarte a tomar decisiones inteligentes en Football Studio Dice Live.
-            </p>
-            <div className="mt-8 flex justify-center">
-              <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
-                Obtén Señales Ahora
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-            </div>
+      <div className="relative container px-4 text-center">
+        <div className="max-w-3xl mx-auto">
+          <h1 className="text-4xl font-headline tracking-tighter text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
+            Señales Ganadoras para Football Studio Dice
+          </h1>
+          <p className="mt-4 max-w-2xl mx-auto text-base sm:text-lg text-muted-foreground md:text-xl">
+            Nuestro bot analiza patrones y probabilidades 24/7 para darte las mejores señales y ayudarte a tomar decisiones inteligentes en Football Studio Dice Live.
+          </p>
+          <div className="mt-8 flex justify-center">
+            <Button
+              size="lg"
+              className="bg-accent hover:bg-accent/90 text-accent-foreground"
+            >
+              Obtén Señales Ahora
+              <ArrowRight className="ml-2 h-5 w-5" />
+            </Button>
           </div>
         </div>
       </div>
