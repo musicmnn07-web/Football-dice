@@ -9,7 +9,7 @@ import { RecommendationWidget } from '@/components/ai/recommendation-widget';
 export const metadata: Metadata = {
   title: 'Redzone Rendezvous',
   description:
-    'The ultimate companion app for football strategy and fun. Dive into the game like never before!',
+    'La aplicación complementaria definitiva para la estrategia y diversión del fútbol americano. ¡Sumérgete en el juego como nunca antes!',
 };
 
 export default function RootLayout({
@@ -18,7 +18,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="es" className="dark">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link

@@ -57,7 +57,7 @@ export function RecommendationWidget() {
           variant="default"
           size="icon"
           className="fixed bottom-6 right-6 h-16 w-16 rounded-full shadow-2xl bg-accent hover:bg-accent/90 text-accent-foreground z-50 animate-pulse"
-          aria-label="Get Personalized Recommendations"
+          aria-label="Obtener recomendaciones personalizadas"
         >
           <BrainCircuit className="h-8 w-8" />
         </Button>
@@ -65,10 +65,10 @@ export function RecommendationWidget() {
       <DialogContent className="sm:max-w-md">
         <DialogHeader>
           <DialogTitle className="font-headline text-2xl">
-            Personalized Tips
+            Consejos Personalizados
           </DialogTitle>
           <DialogDescription>
-            Based on your browsing, here are some things you might have missed.
+            Basado en tu navegación, aquí hay algunas cosas que podrías haberte perdido.
           </DialogDescription>
         </DialogHeader>
         <div className="py-4 min-h-[100px] flex items-center justify-center">
@@ -84,7 +84,7 @@ export function RecommendationWidget() {
             </p>
           ) : (
             <p className="text-sm text-center text-muted-foreground">
-              Click &quot;Generate&quot; to get your personalized tips.
+              Haz clic en &quot;Generar&quot; para obtener tus consejos personalizados.
             </p>
           )}
         </div>
@@ -95,7 +95,7 @@ export function RecommendationWidget() {
             className="w-full"
             variant="secondary"
           >
-            {isPending ? 'Generating...' : 'Generate My Tips'}
+            {isPending ? 'Generando...' : 'Generar Mis Consejos'}
           </Button>
         </DialogFooter>
       </DialogContent>

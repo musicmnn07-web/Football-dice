@@ -10,43 +10,43 @@ export default function WarningsPage() {
             <AlertTriangle className="w-12 h-12 text-accent" />
           </div>
           <CardTitle className="text-4xl font-headline">
-            Important Warnings & Disclaimers
+            Advertencias y Descargos de Responsabilidad Importantes
           </CardTitle>
           <CardDescription>
-            Please read the following information carefully before using Redzone Rendezvous.
+            Por favor, lee la siguiente información cuidadosamente antes de usar Redzone Rendezvous.
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-6 text-muted-foreground">
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              In-App Purchases
+              Compras Dentro de la Aplicación
             </h3>
             <p>
-              This app contains optional in-app purchases. These can enhance gameplay but are not required to play or win. Please manage your device settings if you wish to restrict in-app purchases.
+              Esta aplicación contiene compras opcionales dentro de la aplicación. Estas pueden mejorar la jugabilidad pero no son necesarias para jugar o ganar. Por favor, gestiona la configuración de tu dispositivo si deseas restringir las compras dentro de la aplicación.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Addiction & Responsible Gaming
+              Adicción y Juego Responsable
             </h3>
             <p>
-              Our game is designed to be engaging, but it's important to play responsibly. Take regular breaks and do not let gaming interfere with your daily responsibilities. If you feel your gaming habits are becoming problematic, please seek help from a professional.
+              Nuestro juego está diseñado para ser atractivo, pero es importante jugar de manera responsable. Toma descansos regulares y no permitas que el juego interfiera con tus responsabilidades diarias. Si sientes que tus hábitos de juego se están volviendo problemáticos, busca ayuda de un profesional.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Data Usage
+              Uso de Datos
             </h3>
             <p>
-              Redzone Rendezvous requires an internet connection for online multiplayer and other features. This may consume data from your mobile plan. Please be aware of your data usage, especially when not connected to Wi-Fi.
+              Redzone Rendezvous requiere una conexión a internet para el multijugador en línea y otras funciones. Esto puede consumir datos de tu plan móvil. Por favor, sé consciente de tu uso de datos, especialmente cuando no estés conectado a una red Wi-Fi.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Fair Play
+              Juego Limpio
             </h3>
             <p>
-              The use of third-party software, cheats, or exploits is strictly forbidden. Any account found to be engaging in such activities will be subject to a permanent ban without notice. Let's keep the game fair and fun for everyone.
+              El uso de software de terceros, trampas o exploits está estrictamente prohibido. Cualquier cuenta que se encuentre participando en tales actividades será sujeta a una prohibición permanente sin previo aviso. Mantengamos el juego justo y divertido para todos.
             </p>
           </div>
         </CardContent>

@@ -8,7 +8,7 @@ export function Footer() {
         <div className="flex flex-col items-center md:items-start gap-4">
             <Logo />
             <p className="text-sm text-muted-foreground text-center md:text-left">
-                © {new Date().getFullYear()} Redzone Rendezvous. All rights reserved.
+                © {new Date().getFullYear()} Redzone Rendezvous. Todos los derechos reservados.
             </p>
         </div>
         <div className="flex items-center gap-4">

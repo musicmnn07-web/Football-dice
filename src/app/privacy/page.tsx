@@ -9,57 +9,57 @@ export default function PrivacyPolicyPage() {
           <div className="flex justify-center mb-4">
             <Shield className="w-12 h-12 text-accent" />
           </div>
-          <CardTitle className="text-4xl font-headline">Privacy Policy</CardTitle>
+          <CardTitle className="text-4xl font-headline">Política de Privacidad</CardTitle>
           <CardDescription>
-            Last Updated: {new Date().toLocaleDateString()}
+            Última Actualización: {new Date().toLocaleDateString('es-ES')}
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-6 text-muted-foreground">
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Introduction
+              Introducción
             </h3>
             <p>
-              Redzone Rendezvous ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.
+              Redzone Rendezvous ("nosotros", "nuestro" o "nos") se compromete a proteger tu privacidad. Esta Política de Privacidad explica cómo recopilamos, usamos, divulgamos y salvaguardamos tu información cuando usas nuestra aplicación móvil.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Information We Collect
+              Información que Recopilamos
             </h3>
             <p>
-              We may collect information about you in a variety of ways. The information we may collect via the Application includes:
-              <br />- <strong>Personal Data:</strong> Personally identifiable information, such as your username, email address, and profile picture, that you voluntarily give to us when choosing to participate in various activities related to the Application.
-              <br />- <strong>Gameplay Data:</strong> We collect data related to your in-game activity, such as your game progress, player stats, and match history to improve your experience.
-              <br />- <strong>Device Data:</strong> Information about your mobile device, including device ID, model, and operating system, to optimize performance and troubleshoot issues.
+              Podemos recopilar información sobre ti de varias maneras. La información que podemos recopilar a través de la Aplicación incluye:
+              <br />- <strong>Datos Personales:</strong> Información de identificación personal, como tu nombre de usuario, dirección de correo electrónico y foto de perfil, que nos proporcionas voluntariamente al elegir participar en diversas actividades relacionadas con la Aplicación.
+              <br />- <strong>Datos de Juego:</strong> Recopilamos datos relacionados con tu actividad en el juego, como tu progreso en el juego, estadísticas de jugadores e historial de partidos para mejorar tu experiencia.
+              <br />- <strong>Datos del Dispositivo:</strong> Información sobre tu dispositivo móvil, incluido el ID del dispositivo, el modelo y el sistema operativo, para optimizar el rendimiento y solucionar problemas.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Use of Your Information
+              Uso de Tu Información
             </h3>
             <p>
-              Having accurate information about you permits us to provide you with a smooth, efficient, and customized experience. Specifically, we may use information collected about you via the Application to:
-              <br />- Create and manage your account.
-              <br />- Personalize and improve your gaming experience.
-              <br />- Monitor and analyze usage and trends to improve the Application.
-              <br />- Notify you of updates to the Application.
+              Tener información precisa sobre ti nos permite ofrecerte una experiencia fluida, eficiente y personalizada. Específicamente, podemos usar la información recopilada sobre ti a través de la Aplicación para:
+              <br />- Crear y gestionar tu cuenta.
+              <br />- Personalizar y mejorar tu experiencia de juego.
+              <br />- Monitorear y analizar el uso y las tendencias para mejorar la Aplicación.
+              <br />- Notificarte sobre actualizaciones de la Aplicación.
             </p>
           </div>
            <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Data Security
+              Seguridad de los Datos
             </h3>
             <p>
-              We use administrative, technical, and physical security measures to help protect your personal information. While we have taken reasonable steps to secure the personal information you provide to us, please be aware that despite our efforts, no security measures are perfect or impenetrable.
+              Utilizamos medidas de seguridad administrativas, técnicas y físicas para ayudar a proteger tu información personal. Si bien hemos tomado medidas razonables para proteger la información personal que nos proporcionas, ten en cuenta que, a pesar de nuestros esfuerzos, ninguna medida de seguridad es perfecta o impenetrable.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Contact Us
+              Contáctanos
             </h3>
             <p>
-              If you have questions or comments about this Privacy Policy, please contact us at: privacy@redzonerendezvous.com
+              Si tienes preguntas o comentarios sobre esta Política de Privacidad, por favor contáctanos en: privacy@redzonerendezvous.com
             </p>
           </div>
         </CardContent>

@@ -11,10 +11,10 @@ import { Logo } from '@/components/logo';
 import { cn } from '@/lib/utils';
 
 const navLinks = [
-  { href: '/guide', label: 'User Guide' },
-  { href: '/warnings', label: 'Warnings' },
-  { href: '/privacy', label: 'Privacy' },
-  { href: '/terms', label: 'Terms' },
+  { href: '/guide', label: 'Guía de Usuario' },
+  { href: '/warnings', label: 'Advertencias' },
+  { href: '/privacy', label: 'Privacidad' },
+  { href: '/terms', label: 'Términos' },
 ];
 
 export function Header() {
@@ -33,7 +33,7 @@ export function Header() {
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
                 <Menu className="h-6 w-6" />
-                <span className="sr-only">Open menu</span>
+                <span className="sr-only">Abrir menú</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="left" className="pr-0">

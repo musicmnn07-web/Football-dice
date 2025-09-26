@@ -23,17 +23,17 @@ export function HeroSection() {
         <div className="container px-4 text-center">
           <div className="max-w-3xl mx-auto">
             <h1 className="text-4xl font-headline tracking-tighter text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
-              Dominate the Gridiron
+              Domina el Campo de Juego
             </h1>
             <p className="mt-4 max-w-xl mx-auto text-lg text-muted-foreground md:text-xl">
-              Redzone Rendezvous is your ultimate playbook. Combine strategy,
-              luck, and skill to outsmart your opponents and lead your team to
-              glory.
+              Redzone Rendezvous es tu libro de jugadas definitivo. Combina estrategia,
+              suerte y habilidad para superar a tus oponentes y llevar a tu equipo a
+              la gloria.
             </p>
             <div className="mt-8 flex justify-center">
               <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
                 <Download className="mr-2 h-5 w-5" />
-                Download for Android
+                Descargar para Android
               </Button>
             </div>
           </div>

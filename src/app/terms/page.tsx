@@ -9,53 +9,53 @@ export default function TermsOfServicePage() {
             <div className="flex justify-center mb-4">
                 <FileText className="w-12 h-12 text-accent" />
             </div>
-          <CardTitle className="text-4xl font-headline">Terms of Service</CardTitle>
+          <CardTitle className="text-4xl font-headline">Términos de Servicio</CardTitle>
           <CardDescription>
-            Last Updated: {new Date().toLocaleDateString()}
+            Última Actualización: {new Date().toLocaleDateString('es-ES')}
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-6 text-muted-foreground">
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              1. Acceptance of Terms
+              1. Aceptación de los Términos
             </h3>
             <p>
-              By accessing or using the Redzone Rendezvous application (the "Service"), you agree to be bound by these Terms of Service ("Terms"). If you disagree with any part of the terms, then you may not access the Service.
+              Al acceder o utilizar la aplicación Redzone Rendezvous (el "Servicio"), aceptas estar sujeto a estos Términos de Servicio ("Términos"). Si no estás de acuerdo con alguna parte de los términos, no podrás acceder al Servicio.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              2. User Accounts
+              2. Cuentas de Usuario
             </h3>
             <p>
-              When you create an account with us, you must provide information that is accurate, complete, and current at all times. Failure to do so constitutes a breach of the Terms, which may result in immediate termination of your account on our Service. You are responsible for safeguarding the password that you use to access the Service.
+              Cuando creas una cuenta con nosotros, debes proporcionar información que sea precisa, completa y actual en todo momento. El no hacerlo constituye una violación de los Términos, lo que puede resultar en la terminación inmediata de tu cuenta en nuestro Servicio. Eres responsable de salvaguardar la contraseña que utilizas para acceder al Servicio.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              3. User Conduct
+              3. Conducta del Usuario
             </h3>
             <p>
-              You agree not to use the Service to:
-              <br />- Post or transmit any content that is disruptive, uncivil, abusive, vulgar, profane, obscene, hateful, or harassing.
-              <br />- Violate any applicable laws or regulations.
-              <br />- Use cheats, exploits, automation software, bots, hacks, mods, or any unauthorized third-party software designed to modify or interfere with the Service.
+              Aceptas no utilizar el Servicio para:
+              <br />- Publicar o transmitir cualquier contenido que sea disruptivo, incivil, abusivo, vulgar, profano, obsceno, odioso o acosador.
+              <br />- Violar cualquier ley o regulación aplicable.
+              <br />- Usar trampas, exploits, software de automatización, bots, hacks, mods o cualquier software de terceros no autorizado diseñado para modificar o interferir con el Servicio.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              4. Termination
+              4. Terminación
             </h3>
             <p>
-              We may terminate or suspend your account immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms. Upon termination, your right to use the Service will immediately cease.
+              Podemos terminar o suspender tu cuenta inmediatamente, sin previo aviso ni responsabilidad, por cualquier motivo, incluido, entre otros, si incumples los Términos. Tras la terminación, tu derecho a usar el Servicio cesará inmediatamente.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              5. Changes to Terms
+              5. Cambios en los Términos
             </h3>
             <p>
-              We reserve the right, at our sole discretion, to modify or replace these Terms at any time. We will provide notice of any changes by posting the new Terms of Service on this page.
+              Nos reservamos el derecho, a nuestra entera discreción, de modificar o reemplazar estos Términos en cualquier momento. Notificaremos cualquier cambio publicando los nuevos Términos de Servicio en esta página.
             </p>
           </div>
         </CardContent>

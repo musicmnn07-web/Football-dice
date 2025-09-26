@@ -39,14 +39,16 @@ const prompt = ai.definePrompt({
   name: 'personalizedRecommendationsPrompt',
   input: {schema: PersonalizedRecommendationsInputSchema},
   output: {schema: PersonalizedRecommendationsOutputSchema},
-  prompt: `You are an AI assistant designed to provide personalized recommendations for the Redzone Rendezvous app website.
+  prompt: `Eres un asistente de IA diseñado para proporcionar recomendaciones personalizadas para el sitio web de la aplicación Redzone Rendezvous.
 
-  Based on the user's browsing history, identify sections, warnings, and information that the user might have missed or would find relevant.
+  Basándote en el historial de navegación del usuario, identifica secciones, advertencias e información que el usuario podría haberse perdido o que encontraría relevante.
 
-  User History: {{{userHistory}}}
+  El idioma de respuesta debe ser español.
 
-  Provide a concise list of recommendations to help the user quickly access relevant content and understand all aspects of the app.
-  The recommendations should be specific, actionable, and prioritize important information.
+  Historial del Usuario: {{{userHistory}}}
+
+  Proporciona una lista concisa de recomendaciones para ayudar al usuario a acceder rápidamente a contenido relevante y comprender todos los aspectos de la aplicación.
+  Las recomendaciones deben ser específicas, accionables y priorizar la información importante.
   `,
 });
 

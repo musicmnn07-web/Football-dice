@@ -10,41 +10,41 @@ export default function GuidePage() {
             <div className="flex justify-center mb-4">
                 <BookOpen className="w-12 h-12 text-accent" />
             </div>
-          <CardTitle className="text-4xl font-headline">User Guide</CardTitle>
+          <CardTitle className="text-4xl font-headline">Guía de Usuario</CardTitle>
           <CardDescription>
-            Your official playbook for mastering Redzone Rendezvous.
+            Tu manual oficial para dominar Redzone Rendezvous.
           </CardDescription>
         </CardHeader>
         <CardContent>
           <Accordion type="single" collapsible className="w-full">
             <AccordionItem value="item-1">
-              <AccordionTrigger className="text-lg font-headline">Getting Started</AccordionTrigger>
+              <AccordionTrigger className="text-lg font-headline">Para Empezar</AccordionTrigger>
               <AccordionContent className="text-muted-foreground">
-                Welcome to Redzone Rendezvous! Your first step is to create your team and customize your coach profile. From the main menu, select 'My Team' to choose your logo, colors, and initial player roster. Don't worry, you can make changes later!
+                ¡Bienvenido a Redzone Rendezvous! Tu primer paso es crear tu equipo y personalizar tu perfil de entrenador. Desde el menú principal, selecciona 'Mi Equipo' para elegir tu logo, colores y lista inicial de jugadores. ¡No te preocupes, puedes hacer cambios más tarde!
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value="item-2">
-              <AccordionTrigger className="text-lg font-headline">Understanding the Game Screen</AccordionTrigger>
+              <AccordionTrigger className="text-lg font-headline">Entendiendo la Pantalla de Juego</AccordionTrigger>
               <AccordionContent className="text-muted-foreground">
-                The game screen shows the current down, distance, score, and time remaining. Your play-calling interface is at the bottom. You'll see options for offense, defense, and special teams. Your available dice rolls and special abilities are displayed on the right side.
+                La pantalla de juego muestra el down actual, la distancia, el marcador y el tiempo restante. Tu interfaz para llamar jugadas está en la parte inferior. Verás opciones para ofensiva, defensiva y equipos especiales. Tus tiradas de dados y habilidades especiales disponibles se muestran en el lado derecho.
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value="item-3">
-              <AccordionTrigger className="text-lg font-headline">Calling a Play</AccordionTrigger>
+              <AccordionTrigger className="text-lg font-headline">Llamando una Jugada</AccordionTrigger>
               <AccordionContent className="text-muted-foreground">
-                On offense, choose from run, pass, or trick plays. Each play has a risk/reward level. On defense, you'll need to anticipate your opponent's move. A successful prediction can lead to a turnover! After selecting a play, you will roll dice to determine the outcome.
+                En la ofensiva, elige entre jugadas de carrera, pase o truco. Cada jugada tiene un nivel de riesgo/recompensa. En la defensiva, necesitarás anticipar el movimiento de tu oponente. ¡Una predicción exitosa puede resultar en una pérdida de balón! Después de seleccionar una jugada, lanzarás los dados para determinar el resultado.
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value="item-4">
-              <AccordionTrigger className="text-lg font-headline">Using Dice and Special Abilities</AccordionTrigger>
+              <AccordionTrigger className="text-lg font-headline">Uso de Dados y Habilidades Especiales</AccordionTrigger>
               <AccordionContent className="text-muted-foreground">
-                You earn dice rolls by completing objectives and winning games. Use them to influence a play's outcome, such as adding extra yards to a run or increasing the chance of a completed pass. Special abilities are powerful, single-use actions that can turn the tide of a game. Use them wisely!
+                Ganas tiradas de dados completando objetivos y ganando partidos. Úsalas para influir en el resultado de una jugada, como añadir yardas extra a una carrera o aumentar la probabilidad de un pase completado. Las habilidades especiales son acciones potentes de un solo uso que pueden cambiar el curso de un partido. ¡Úsalas sabiamente!
               </AccordionContent>
             </AccordionItem>
              <AccordionItem value="item-5">
-              <AccordionTrigger className="text-lg font-headline">Leagues and Progression</AccordionTrigger>
+              <AccordionTrigger className="text-lg font-headline">Ligas y Progresión</AccordionTrigger>
               <AccordionContent className="text-muted-foreground">
-                Join a league to compete against other players in a season format. Winning games earns you experience points (XP) to level up your team, unlocking new players, plays, and special abilities. Check the 'League' tab to see standings and upcoming matches.
+                Únete a una liga para competir contra otros jugadores en un formato de temporada. Ganar partidos te otorga puntos de experiencia (XP) para subir de nivel a tu equipo, desbloqueando nuevos jugadores, jugadas y habilidades especiales. Consulta la pestaña 'Liga' para ver las clasificaciones y los próximos partidos.
               </AccordionContent>
             </AccordionItem>
           </Accordion>

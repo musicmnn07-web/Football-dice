@@ -5,27 +5,27 @@ import { FootballIcon } from '../icons/football-icon';
 const features = [
   {
     icon: <FootballIcon className="w-8 h-8 text-accent" />,
-    title: 'Dynamic Playcalling',
+    title: 'Llamadas de Jugada Dinámicas',
     description:
-      'Experience a revolutionary way to call plays. Your decisions shape the outcome of every down.',
+      'Experimenta una forma revolucionaria de llamar jugadas. Tus decisiones dan forma al resultado de cada down.',
   },
   {
     icon: <Dices className="w-8 h-8 text-accent" />,
-    title: 'Strategic Dice Rolls',
+    title: 'Tiradas de Dados Estratégicas',
     description:
-      'Luck meets strategy. Use dice rolls to gain advantages, but be wary of unpredictable fumbles and penalties.',
+      'La suerte se encuentra con la estrategia. Usa tiradas de dados para obtener ventajas, pero ten cuidado con fumbles y penalizaciones impredecibles.',
   },
   {
     icon: <BrainCog className="w-8 h-8 text-accent" />,
-    title: 'AI Opponents',
+    title: 'Oponentes de IA',
     description:
-      'Challenge yourself against smart AI that adapts to your playstyle, providing a unique challenge every game.',
+      'Desafíate contra una IA inteligente que se adapta a tu estilo de juego, proporcionando un desafío único en cada partido.',
   },
   {
     icon: <Trophy className="w-8 h-8 text-accent" />,
-    title: 'League & Tournaments',
+    title: 'Ligas y Torneos',
     description:
-      'Compete against players worldwide. Climb the leaderboards and prove you are the ultimate football mastermind.',
+      'Compite contra jugadores de todo el mundo. Sube en las tablas de clasificación y demuestra que eres el maestro del fútbol americano definitivo.',
   },
 ];
 
@@ -35,10 +35,10 @@ export function Features() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-headline tracking-tighter sm:text-4xl md:text-5xl">
-            Why You'll Love It
+            Por Qué Te Encantará
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-muted-foreground md:text-lg">
-            A fresh take on football simulation that keeps you on the edge of your seat.
+            Una nueva versión de la simulación de fútbol americano que te mantiene al borde de tu asiento.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
