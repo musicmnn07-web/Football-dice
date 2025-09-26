@@ -26,9 +26,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 max-w-screen-2xl items-center">
         <div className="mr-4 hidden md:flex">
-          <Link href="/" aria-label="Football Dice Inicio">
-            <Logo />
-          </Link>
+          <Logo />
         </div>
 
         <div className="flex items-center md:hidden">
@@ -40,14 +38,12 @@ export function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="left" className="pr-0">
-              <Link
-                href="/"
+              <div
                 className="p-4"
                 onClick={() => setMobileMenuOpen(false)}
-                aria-label="Football Dice Inicio"
               >
                 <Logo />
-              </Link>
+              </div>
               <div className="flex flex-col space-y-2 p-4">
                 {navLinks.map((link) => (
                   <Link
@@ -72,9 +68,7 @@ export function Header() {
         <div className="flex flex-1 items-center justify-between space-x-2 md:justify-end">
           <div className="w-full flex-1 md:w-auto md:flex-none">
             <div className="flex w-full justify-center md:hidden">
-              <Link href="/" aria-label="Football Dice Inicio">
                 <Logo />
-              </Link>
             </div>
           </div>
           <nav className="hidden items-center gap-6 text-sm md:flex">
