@@ -1,4 +1,3 @@
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { BookOpen } from 'lucide-react';
 
@@ -12,42 +11,50 @@ export default function GuidePage() {
             </div>
           <CardTitle className="text-4xl font-headline">Guía de Usuario</CardTitle>
           <CardDescription>
-            Tu manual oficial para dominar Football Dice.
+            Presentación del bot de señales Football Dice.
           </CardDescription>
         </CardHeader>
-        <CardContent>
-          <Accordion type="single" collapsible className="w-full">
-            <AccordionItem value="item-1">
-              <AccordionTrigger className="text-lg font-headline">Para Empezar</AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                ¡Bienvenido a Football Dice! Tu primer paso es crear tu equipo y personalizar tu perfil de entrenador. Desde el menú principal, selecciona 'Mi Equipo' para elegir tu logo, colores y lista inicial de jugadores. ¡No te preocupes, puedes hacer cambios más tarde!
-              </AccordionContent>
-            </AccordionItem>
-            <AccordionItem value="item-2">
-              <AccordionTrigger className="text-lg font-headline">Entendiendo la Pantalla de Juego</AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                La pantalla de juego muestra el down actual, la distancia, el marcador y el tiempo restante. Tu interfaz para llamar jugadas está en la parte inferior. Verás opciones para ofensiva, defensiva y equipos especiales. Tus tiradas de dados y habilidades especiales disponibles se muestran en el lado derecho.
-              </AccordionContent>
-            </AccordionItem>
-            <AccordionItem value="item-3">
-              <AccordionTrigger className="text-lg font-headline">Llamando una Jugada</AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                En la ofensiva, elige entre jugadas de carrera, pase o truco. Cada jugada tiene un nivel de riesgo/recompensa. En la defensiva, necesitarás anticipar el movimiento de tu oponente. ¡Una predicción exitosa puede resultar en una pérdida de balón! Después de seleccionar una jugada, lanzarás los dados para determinar el resultado.
-              </AccordionContent>
-            </AccordionItem>
-            <AccordionItem value="item-4">
-              <AccordionTrigger className="text-lg font-headline">Uso de Dados y Habilidades Especiales</AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                Ganas tiradas de dados completando objetivos y ganando partidos. Úsalas para influir en el resultado de una jugada, como añadir yardas extra a una carrera o aumentar la probabilidad de un pase completado. Las habilidades especiales son acciones potentes de un solo uso que pueden cambiar el curso de un partido. ¡Úsalas sabiamente!
-              </AccordionContent>
-            </AccordionItem>
-             <AccordionItem value="item-5">
-              <AccordionTrigger className="text-lg font-headline">Ligas y Progresión</AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
-                Únete a una liga para competir contra otros jugadores en un formato de temporada. Ganar partidos te otorga puntos de experiencia (XP) para subir de nivel a tu equipo, desbloqueando nuevos jugadores, jugadas y habilidades especiales. Consulta la pestaña 'Liga' para ver las clasificaciones y los próximos partidos.
-              </AccordionContent>
-            </AccordionItem>
-          </Accordion>
+        <CardContent className="space-y-6 text-muted-foreground">
+          <div className="space-y-2">
+            <p>
+              El bot Football Dice es una herramienta automatizada diseñada para ofrecer señales y análisis para el juego Football Studio Dice Live. Basado en un análisis constante de patrones, rachas, colores y probabilidades, el bot te proporciona indicaciones para optimizar tu estrategia.
+            </p>
+          </div>
+          <div className="space-y-2">
+            <h3 className="text-xl font-semibold font-headline text-foreground">
+              ¿Cómo funciona?
+            </h3>
+            <p>
+              El bot envía señales las 24 horas del día, los 7 días de la semana, indicando en qué color apostar (Rojo/Local o Azul/Visitante). Cada señal incluye una indicación de protección al empate, ofreciendo una estrategia más completa.
+            </p>
+          </div>
+          <div className="space-y-2">
+            <h3 className="text-xl font-semibold font-headline text-foreground">
+              Sistema de Martingala
+            </h3>
+            <p>
+              Nuestras señales operan con un sistema de Martingala de dos niveles para maximizar las posibilidades de éxito:
+            </p>
+            <ul className="list-disc list-inside space-y-1">
+              <li><strong>Apuesta inicial (nivel 0):</strong> Se realiza la apuesta según la señal principal.</li>
+              <li><strong>Primer nivel de Martingala:</strong> Si la apuesta inicial no es exitosa, se activa el primer nivel.</li>
+              <li><strong>Segundo nivel de Martingala:</strong> Si el primer nivel no tiene éxito, se pasa al segundo.</li>
+            </ul>
+            <p>
+              Una señal se considera ganadora si el resultado es favorable en cualquier nivel (inicial, primer o segundo nivel), o si se produce un empate. Si la señal se pierde en el segundo nivel de Martingala, se da por finalizada.
+            </p>
+          </div>
+          <div className="space-y-2">
+            <h3 className="text-xl font-semibold font-headline text-foreground">
+              Consideraciones importantes
+            </h3>
+            <ul className="list-disc list-inside space-y-2">
+              <li><strong>Herramienta de apoyo:</strong> Football Dice es una guía automatizada. No garantiza ganancias y no es infalible. Su éxito depende de un uso responsable y una gestión adecuada de tu capital.</li>
+              <li><strong>Responsabilidad:</strong> La empresa Corpthia no se hace responsable de las pérdidas que puedan ocurrir. El uso del bot y las apuestas son responsabilidad exclusiva del usuario.</li>
+              <li><strong>Manejo emocional:</strong> Este bot requiere disciplina. Si no puedes controlar tus emociones al apostar, te recomendamos no utilizarlo. Sigue las reglas de la estrategia y evita tomar decisiones impulsivas.</li>
+              <li><strong>Solo para adultos:</strong> Este servicio es exclusivamente para mayores de edad.</li>
+            </ul>
+          </div>
         </CardContent>
       </Card>
     </div>
