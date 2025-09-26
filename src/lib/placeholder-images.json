@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A dramatic shot of a football stadium at night under bright lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1508100134119-f93388e60d95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmb290YmFsbCUyMHN0YWRpdW18ZW58MHx8fHwxNzU4ODU4NDU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "football stadium"
+    },
+    {
+      "id": "screenshot1",
+      "description": "A mobile app screen showing a user profile or dashboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1758411898502-013b0cd3421c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhcHAlMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzU4NzUxMDk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "app dashboard"
+    },
+    {
+      "id": "screenshot2",
+      "description": "A mobile app screen displaying game statistics or analytics.",
+      "imageUrl": "https://images.unsplash.com/photo-1603539947678-cd3954ed515d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhcHAlMjBzdGF0aXN0aWNzfGVufDB8fHx8MTc1ODg2MDEyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "app statistics"
+    },
+    {
+      "id": "screenshot3",
+      "description": "A mobile app screen showing an interactive game or play selection.",
+      "imageUrl": "https://images.unsplash.com/photo-1744974086616-8cd4368609ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhcHAlMjBnYW1lcGxheXxlbnwwfHx8fDE3NTg4NjAxMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "app gameplay"
+    }
+  ]
 }

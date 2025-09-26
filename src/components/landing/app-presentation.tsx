@@ -1,0 +1,40 @@
+import Image from 'next/image';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { Card, CardContent } from '@/components/ui/card';
+
+export function AppPresentation() {
+  const screenshots = PlaceHolderImages.filter(p => p.id.startsWith('screenshot'));
+
+  return (
+    <section id="presentation" className="py-16 md:py-24 bg-card">
+      <div className="container">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl font-headline tracking-tighter sm:text-4xl md:text-5xl">
+            See It in Action
+          </h2>
+          <p className="mt-4 max-w-2xl mx-auto text-muted-foreground md:text-lg">
+            Explore the clean, intuitive interface designed for strategists and football lovers alike.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          {screenshots.map((screenshot, index) => (
+            <div key={screenshot.id} className="group flex justify-center">
+              <Card className="w-[280px] h-[560px] bg-secondary rounded-[2rem] p-2 border-4 border-secondary overflow-hidden shadow-2xl transform transition-transform duration-500 group-hover:scale-105">
+                <CardContent className="p-0 rounded-[1.5rem] overflow-hidden h-full w-full relative">
+                  <Image
+                    src={screenshot.imageUrl}
+                    alt={screenshot.description}
+                    width={400}
+                    height={800}
+                    className="object-cover h-full w-full"
+                    data-ai-hint={screenshot.imageHint}
+                  />
+                </CardContent>
+              </Card>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
