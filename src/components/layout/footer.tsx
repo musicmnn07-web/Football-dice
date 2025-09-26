@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Twitter, Facebook, Instagram } from 'lucide-react';
+import { Youtube } from 'lucide-react';
 import { Logo } from '../logo';
 
 export function Footer() {
@@ -17,23 +17,9 @@ export function Footer() {
           <a
             href="#"
             className="text-muted-foreground transition-colors hover:text-foreground"
-            aria-label="Twitter"
+            aria-label="YouTube"
           >
-            <Twitter className="h-5 w-5" />
-          </a>
-          <a
-            href="#"
-            className="text-muted-foreground transition-colors hover:text-foreground"
-            aria-label="Facebook"
-          >
-            <Facebook className="h-5 w-5" />
-          </a>
-          <a
-            href="#"
-            className="text-muted-foreground transition-colors hover:text-foreground"
-            aria-label="Instagram"
-          >
-            <Instagram className="h-5 w-5" />
+            <Youtube className="h-5 w-5" />
           </a>
         </div>
       </div>
