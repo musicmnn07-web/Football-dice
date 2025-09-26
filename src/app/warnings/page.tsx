@@ -17,38 +17,66 @@ export default function WarningsPage() {
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-6 text-muted-foreground">
-          <div className="space-y-2">
-            <h3 className="text-xl font-semibold font-headline text-foreground">
-              Compras Dentro de la Aplicación
+          <div className="space-y-4 rounded-lg border border-destructive/50 bg-destructive/10 p-6">
+             <h3 className="text-2xl font-semibold font-headline text-destructive">
+              ADVERTENCIA: Guía de Juego Responsable
             </h3>
-            <p>
-              Esta aplicación contiene compras opcionales dentro de la aplicación. Estas pueden mejorar la jugabilidad pero no son necesarias para jugar o ganar. Por favor, gestiona la configuración de tu dispositivo si deseas restringir las compras dentro de la aplicación.
+            <p className="text-destructive/90">
+              Es fundamental entender que los juegos de azar, como <strong>Football Studio Dice Live</strong>, son una forma de entretenimiento y no una fuente de ingresos. Jugar de manera responsable es clave para disfrutar sin poner en riesgo tu bienestar financiero y personal.
             </p>
           </div>
+
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Adicción y Juego Responsable
+              1. Establece un presupuesto y respétalo
             </h3>
-            <p>
-              Nuestro juego está diseñado para ser atractivo, pero es importante jugar de manera responsable. Toma descansos regulares y no permitas que el juego interfiera con tus responsabilidades diarias. Si sientes que tus hábitos de juego se están voliendo problemáticos, busca ayuda de un profesional.
-            </p>
+            <ul className="list-disc list-inside space-y-1">
+                <li><strong>Define un límite de dinero:</strong> Antes de empezar a jugar, decide cuánto dinero estás dispuesto a perder. Utiliza solo fondos que puedas permitirte gastar en entretenimiento.</li>
+                <li><strong>No persigas las pérdidas:</strong> Nunca intentes recuperar el dinero perdido. Esto es una trampa muy común que solo lleva a pérdidas mayores. Si pierdes tu presupuesto, detente.</li>
+            </ul>
           </div>
+
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Uso de Datos
+              2. Controla el tiempo que dedicas a jugar
             </h3>
-            <p>
-              Football Dice requiere una conexión a internet para el multijugador en línea y otras funciones. Esto puede consumir datos de tu plan móvil. Por favor, sé consciente de tu uso de datos, especialmente cuando no estés conectado a una red Wi-Fi.
-            </p>
+            <ul className="list-disc list-inside space-y-1">
+                <li><strong>Establece un límite de tiempo:</strong> Decide de antemano cuánto tiempo vas a jugar y respétalo.</li>
+                <li><strong>Haz pausas frecuentes:</strong> Tomar descansos te ayuda a mantener la claridad mental y a no dejarte llevar por la emoción del momento.</li>
+            </ul>
           </div>
+
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Juego Limpio
+              3. Entiende el juego y sus riesgos
             </h3>
-            <p>
-              El uso de software de terceros, trampas o exploits está estrictamente prohibido. Cualquier cuenta que se encuentre participando en tales actividades será sujeta a una prohibición permanente sin previo aviso. Mantengamos el juego justo y divertido para todos.
-            </p>
+            <ul className="list-disc list-inside space-y-1">
+                <li><strong>Aprende las reglas:</strong> Asegúrate de entender completamente cómo funciona el juego y cuáles son las probabilidades de ganar o perder.</li>
+                <li><strong>La &quot;suerte&quot; no se puede controlar:</strong> Los resultados son completamente aleatorios. No hay estrategias que garanticen ganancias a largo plazo.</li>
+            </ul>
           </div>
+
+          <div className="space-y-2">
+            <h3 className="text-xl font-semibold font-headline text-foreground">
+              4. No juegues bajo la influencia
+            </h3>
+             <ul className="list-disc list-inside space-y-1">
+                <li><strong>Evita el alcohol y las drogas:</strong> Jugar mientras estás bajo la influencia de estas sustancias puede nublar tu juicio y llevarte a tomar decisiones imprudentes.</li>
+                <li><strong>Juega con una mente clara:</strong> Asegúrate de estar emocionalmente estable. Evita jugar cuando te sientas estresado, triste, o ansioso.</li>
+            </ul>
+          </div>
+          
+          <div className="space-y-2">
+            <h3 className="text-xl font-semibold font-headline text-foreground">
+              5. Busca ayuda si crees que tienes un problema
+            </h3>
+            <ul className="list-disc list-inside space-y-1">
+                <li><strong>Reconoce las señales de alerta:</strong> Si el juego deja de ser divertido y se convierte en una necesidad, o si afecta tus finanzas y relaciones personales, es una señal de que podrías tener un problema.</li>
+                <li><strong>Pide ayuda profesional:</strong> Si sientes que el juego se ha vuelto incontrolable, busca el apoyo de profesionales o de organizaciones dedicadas a la prevención y el tratamiento de la ludopatía.</li>
+            </ul>
+             <p className="mt-2">Recuerda siempre que el objetivo es divertirse de forma segura. Si el juego deja de ser una forma de entretenimiento, es hora de parar.</p>
+          </div>
+
         </CardContent>
       </Card>
     </div>
