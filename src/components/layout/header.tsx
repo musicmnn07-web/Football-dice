@@ -9,7 +9,6 @@ import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Logo } from '@/components/logo';
 import { cn } from '@/lib/utils';
-import { RecommendationWidget } from '../ai/recommendation-widget';
 
 const navLinks = [
   { href: '/guide', label: 'Guía de Usuario' },
@@ -89,7 +88,6 @@ export function Header() {
           </nav>
         </div>
       </div>
-      <RecommendationWidget />
     </header>
   );
 }
