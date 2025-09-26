@@ -32,7 +32,7 @@ export function HeroSection() {
               size="lg"
               className="bg-accent hover:bg-accent/90 text-accent-foreground"
             >
-              Obtener el Bot
+              Empezar a Ganar
               <ArrowRight className="ml-2 h-5 w-5" />
             </Button>
           </div>
