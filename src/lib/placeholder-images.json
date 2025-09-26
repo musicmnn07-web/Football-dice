@@ -23,6 +23,12 @@
       "description": "Una pantalla de aplicación móvil que muestra un juego interactivo o una selección de jugadas.",
       "imageUrl": "https://images.unsplash.com/photo-1744974086616-8cd4368609ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhcHAlMjBnYW1lcGxheXxlbnwwfHx8fDE3NTg4NjAxMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "app jugabilidad"
+    },
+    {
+      "id": "screenshot4",
+      "description": "Una pantalla de aplicación móvil que muestra una notificación de señal del bot.",
+      "imageUrl": "https://images.unsplash.com/photo-1643845899704-cf6f11df7d93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhcHAlMjBub3RpZmljYXRpb258ZW58MHx8fHwxNzU4ODY0MDk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "app notification"
     }
   ]
 }

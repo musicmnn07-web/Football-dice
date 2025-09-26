@@ -16,8 +16,8 @@ export function AppPresentation() {
             Explora una interfaz diseñada para que sigas las señales y gestiones tu estrategia de forma clara y sencilla.
           </p>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {screenshots.map((screenshot, index) => (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          {screenshots.map((screenshot) => (
             <div key={screenshot.id} className="group flex justify-center">
               <Card className="w-[280px] h-[560px] bg-secondary rounded-[2rem] p-2 border-4 border-secondary overflow-hidden shadow-2xl transform transition-transform duration-500 group-hover:scale-105">
                 <CardContent className="p-0 rounded-[1.5rem] overflow-hidden h-full w-full relative">
