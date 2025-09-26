@@ -11,7 +11,7 @@ export default function TermsOfServicePage() {
             </div>
           <CardTitle className="text-4xl font-headline">Términos de Servicio</CardTitle>
           <CardDescription>
-            Última Actualización: {new Date().toLocaleDateString('es-ES')}
+            Última Actualización: 25 de septiembre de 2025
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-6 text-muted-foreground">
@@ -20,42 +20,74 @@ export default function TermsOfServicePage() {
               1. Aceptación de los Términos
             </h3>
             <p>
-              Al acceder o utilizar la aplicación Football Dice (el "Servicio"), aceptas estar sujeto a estos Términos de Servicio ("Términos"). Si no estás de acuerdo con alguna parte de los términos, no podrás acceder al Servicio.
+              Al acceder o utilizar la aplicación Football Dice (en adelante, el "Servicio"), usted acepta estar legalmente obligado por estos Términos de Servicio ("Términos"). Si no está de acuerdo con alguna parte de los términos, no podrá acceder al Servicio.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              2. Cuentas de Usuario
+              2. Descripción del Servicio
             </h3>
             <p>
-              Cuando creas una cuenta con nosotros, debes proporcionar información que sea precisa, completa y actual en todo momento. El no hacerlo constituye una violación de los Términos, lo que puede resultar en la terminación inmediata de tu cuenta en nuestro Servicio. Eres responsable de salvaguardar la contraseña que utilizas para acceder al Servicio.
+              Football Dice es una herramienta de software automatizada que proporciona señales y análisis para el juego de casino en vivo "Football Studio Dice Live". El Servicio está destinado a ser una guía y una herramienta de apoyo para el entretenimiento. No es un servicio de apuestas y no facilita transacciones financieras relacionadas con el juego.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              3. Conducta del Usuario
+              3. Cuentas de Usuario
             </h3>
             <p>
-              Aceptas no utilizar el Servicio para:
-              <br />- Publicar o transmitir cualquier contenido que sea disruptivo, incivil, abusivo, vulgar, profano, obsceno, odioso o acosador.
-              <br />- Violar cualquier ley o regulación aplicable.
-              <br />- Usar trampas, exploits, software de automatización, bots, hacks, mods o cualquier software de terceros no autorizado diseñado para modificar o interferir con el Servicio.
+              Para acceder al Servicio, debe crear una cuenta proporcionando un nombre de usuario, una dirección de correo electrónico y una contraseña. Usted es responsable de mantener la confidencialidad de su cuenta y contraseña, y de restringir el acceso a su dispositivo. Acepta la responsabilidad de todas las actividades que ocurran bajo su cuenta.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              4. Terminación
+              4. Uso Aceptable y Conducta
             </h3>
             <p>
-              Podemos terminar o suspender tu cuenta inmediatamente, sin previo aviso ni responsabilidad, por cualquier motivo, incluido, entre otros, si incumples los Términos. Tras la terminación, tu derecho a usar el Servicio cesará inmediatamente.
+              Usted se compromete a no utilizar el Servicio para ningún propósito ilegal o prohibido por estos Términos. Se prohíbe el uso de cualquier software de automatización, bot, hack o cualquier otro software de terceros no autorizado para modificar o interferir con el Servicio.
             </p>
           </div>
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              5. Cambios en los Términos
+             5. Descargo de Responsabilidad y Limitación de Responsabilidad
             </h3>
             <p>
-              Nos reservamos el derecho, a nuestra entera discreción, de modificar o reemplazar estos Términos en cualquier momento. Notificaremos cualquier cambio publicando los nuevos Términos de Servicio en esta página.
+              El Servicio se proporciona "tal cual" y "según disponibilidad". Football Dice es una herramienta de apoyo y no garantiza ganancias ni resultados específicos. El éxito de las señales depende de múltiples factores, incluida la gestión del riesgo y la disciplina del usuario.
+            </p>
+            <p>
+              Corpthia no se hace responsable de las pérdidas financieras incurridas como resultado del uso de las señales o de las decisiones de apuestas tomadas por el usuario. El juego de azar conlleva un riesgo inherente y debe realizarse de manera responsable.
+            </p>
+          </div>
+           <div className="space-y-2">
+            <h3 className="text-xl font-semibold font-headline text-foreground">
+              6. Propiedad Intelectual
+            </h3>
+            <p>
+             El Servicio y su contenido original, características y funcionalidad son y seguirán siendo propiedad exclusiva de Corpthia y sus licenciantes.
+            </p>
+          </div>
+           <div className="space-y-2">
+            <h3 className="text-xl font-semibold font-headline text-foreground">
+              7. Terminación
+            </h3>
+            <p>
+              Podemos rescindir o suspender su acceso a nuestro Servicio de inmediato, sin previo aviso ni responsabilidad, por cualquier motivo, incluido, entre otros, el incumplimiento de los Términos.
+            </p>
+          </div>
+          <div className="space-y-2">
+            <h3 className="text-xl font-semibold font-headline text-foreground">
+              8. Cambios en los Términos
+            </h3>
+            <p>
+              Nos reservamos el derecho, a nuestra entera discreción, de modificar o reemplazar estos Términos en cualquier momento. Le notificaremos cualquier cambio publicando los nuevos Términos de Servicio en esta página.
+            </p>
+          </div>
+           <div className="space-y-2">
+            <h3 className="text-xl font-semibold font-headline text-foreground">
+              9. Ley Aplicable
+            </h3>
+            <p>
+             Estos Términos se regirán e interpretarán de acuerdo con las leyes de la jurisdicción en la que opera Corpthia, sin tener en cuenta sus disposiciones sobre conflicto de leyes.
             </p>
           </div>
         </CardContent>
