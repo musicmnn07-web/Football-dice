@@ -10,10 +10,10 @@ export function AppPresentation() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-headline tracking-tighter sm:text-4xl md:text-5xl">
-            Míralo en Acción
+            Visualiza tus Ganancias
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-muted-foreground md:text-lg">
-            Explora la interfaz limpia e intuitiva diseñada para estrategas y amantes del fútbol americano por igual.
+            Explora una interfaz diseñada para que sigas las señales y gestiones tu estrategia de forma clara y sencilla.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">

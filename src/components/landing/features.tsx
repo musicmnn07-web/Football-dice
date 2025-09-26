@@ -1,31 +1,30 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Dices, BrainCog, Trophy } from 'lucide-react';
-import { FootballIcon } from '../icons/football-icon';
+import { Signal, ShieldCheck, BarChart, Clock } from 'lucide-react';
 
 const features = [
   {
-    icon: <FootballIcon className="w-8 h-8 text-accent" />,
-    title: 'Llamadas de Jugada Dinámicas',
+    icon: <Signal className="w-8 h-8 text-accent" />,
+    title: 'Señales 24/7',
     description:
-      'Experimenta una forma revolucionaria de llamar jugadas. Tus decisiones dan forma al resultado de cada down.',
+      'Recibe indicaciones de apuesta (Rojo/Azul) en cualquier momento, directamente en tu dispositivo.',
   },
   {
-    icon: <Dices className="w-8 h-8 text-accent" />,
-    title: 'Tiradas de Dados Estratégicas',
+    icon: <ShieldCheck className="w-8 h-8 text-accent" />,
+    title: 'Estrategia Martingala',
     description:
-      'La suerte se encuentra con la estrategia. Usa tiradas de dados para obtener ventajas, pero ten cuidado con fumbles y penalizaciones impredecibles.',
+      'Optimiza tus oportunidades con nuestro sistema de Martingala de dos niveles, diseñado para maximizar ganancias.',
   },
   {
-    icon: <BrainCog className="w-8 h-8 text-accent" />,
-    title: 'Oponentes de IA',
+    icon: <BarChart className="w-8 h-8 text-accent" />,
+    title: 'Análisis de Patrones',
     description:
-      'Desafíate contra una IA inteligente que se adapta a tu estilo de juego, proporcionando un desafío único en cada partido.',
+      'El bot analiza rachas, colores y probabilidades para generar las señales más fiables del mercado.',
   },
   {
-    icon: <Trophy className="w-8 h-8 text-accent" />,
-    title: 'Ligas y Torneos',
+    icon: <Clock className="w-8 h-8 text-accent" />,
+    title: 'Protección al Empate',
     description:
-      'Compite contra jugadores de todo el mundo. Sube en las tablas de clasificación y demuestra que eres el maestro del fútbol americano definitivo.',
+      'Cada señal incluye una recomendación de protección al empate para una estrategia de apuestas más segura y completa.',
   },
 ];
 
@@ -35,10 +34,10 @@ export function Features() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-headline tracking-tighter sm:text-4xl md:text-5xl">
-            Por Qué Te Encantará
+            La Ventaja que Necesitas
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-muted-foreground md:text-lg">
-            Una nueva versión de la simulación de fútbol americano que te mantiene al borde de tu asiento.
+            Descubre por qué nuestro bot de señales es la herramienta definitiva para Football Studio Dice.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
