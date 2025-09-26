@@ -9,57 +9,104 @@ export default function PrivacyPolicyPage() {
           <div className="flex justify-center mb-4">
             <Shield className="w-12 h-12 text-accent" />
           </div>
-          <CardTitle className="text-4xl font-headline">Política de Privacidad</CardTitle>
+          <CardTitle className="text-4xl font-headline">Política de Privacidad de Football Dice</CardTitle>
           <CardDescription>
-            Última Actualización: {new Date().toLocaleDateString('es-ES')}
+            Última actualización: 25 de septiembre de 2025
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-6 text-muted-foreground">
+          <p>
+            Esta Política de Privacidad describe cómo Corpthia, el desarrollador de la aplicación Football Dice, recopila, utiliza y protege la información que nos proporcionas. Al usar nuestra aplicación, aceptas la recopilación y el uso de información de acuerdo con esta política.
+          </p>
+
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Introducción
+              1. Recopilación de Información
             </h3>
             <p>
-              Football Dice ("nosotros", "nuestro" o "nos") se compromete a proteger tu privacidad. Esta Política de Privacidad explica cómo recopilamos, usamos, divulgamos y salvaguardamos tu información cuando usas nuestra aplicación móvil.
+              <strong>Datos de perfil de usuario:</strong>
+              <br />
+              La única información personal que recopilamos es aquella que nos proporcionas directamente al crear tu perfil para iniciar sesión en la aplicación. Esta información puede incluir:
+            </p>
+            <ul className="list-disc list-inside space-y-1">
+                <li>Un nombre de usuario o apodo.</li>
+                <li>Una dirección de correo electrónico.</li>
+                <li>Una contraseña (que se almacena de forma segura y encriptada).</li>
+            </ul>
+            <p>
+              No recopilamos ni almacenamos ningún otro tipo de información personal, como tu nombre real, número de teléfono, ubicación geográfica o datos de contacto.
             </p>
           </div>
+
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Información que Recopilamos
+              2. Uso de la Información
             </h3>
             <p>
-              Podemos recopilar información sobre ti de varias maneras. La información que podemos recopilar a través de la Aplicación incluye:
-              <br />- <strong>Datos Personales:</strong> Información de identificación personal, como tu nombre de usuario, dirección de correo electrónico y foto de perfil, que nos proporcionas voluntariamente al elegir participar en diversas actividades relacionadas con la Aplicación.
-              <br />- <strong>Datos de Juego:</strong> Recopilamos datos relacionados con tu actividad en el juego, como tu progreso en el juego, estadísticas de jugadores e historial de partidos para mejorar tu experiencia.
-              <br />- <strong>Datos del Dispositivo:</strong> Información sobre tu dispositivo móvil, incluido el ID del dispositivo, el modelo y el sistema operativo, para optimizar el rendimiento y solucionar problemas.
+              La información que recopilamos de tu perfil de usuario tiene un único propósito:
             </p>
+             <ul className="list-disc list-inside space-y-1">
+                <li><strong>Gestión del perfil:</strong> Utilizar tu nombre de usuario y correo electrónico para crear y gestionar tu perfil en la aplicación, permitiéndote iniciar sesión y acceder a las funciones del bot.</li>
+                <li><strong>Seguridad y soporte:</strong> Utilizar tu correo electrónico para verificar tu identidad y, si es necesario, brindarte soporte técnico o ayudarte a recuperar tu cuenta.</li>
+            </ul>
           </div>
+
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Uso de Tu Información
+              3. Divulgación de Información
             </h3>
             <p>
-              Tener información precisa sobre ti nos permite ofrecerte una experiencia fluida, eficiente y personalizada. Específicamente, podemos usar la información recopilada sobre ti a través de la Aplicación para:
-              <br />- Crear y gestionar tu cuenta.
-              <br />- Personalizar y mejorar tu experiencia de juego.
-              <br />- Monitorear y analizar el uso y las tendencias para mejorar la Aplicación.
-              <br />- Notificarte sobre actualizaciones de la Aplicación.
+              No compartimos, vendemos, alquilamos ni divulgamos tu información personal a terceros. Tu información se utiliza exclusivamente para los fines descritos en esta política.
             </p>
           </div>
+
            <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Seguridad de los Datos
+              4. Seguridad de los Datos
             </h3>
             <p>
-              Utilizamos medidas de seguridad administrativas, técnicas y físicas para ayudar a proteger tu información personal. Si bien hemos tomado medidas razonables para proteger la información personal que nos proporcionas, ten en cuenta que, a pesar de nuestros esfuerzos, ninguna medida de seguridad es perfecta o impenetrable.
+              La seguridad de tu información es muy importante para nosotros. Hemos implementado medidas de seguridad razonables para proteger los datos de tu perfil de usuario contra el acceso no autorizado, la divulgación, la alteración o la destrucción. Sin embargo, recuerda que ningún método de transmisión a través de Internet o de almacenamiento electrónico es 100% seguro.
             </p>
           </div>
+
           <div className="space-y-2">
             <h3 className="text-xl font-semibold font-headline text-foreground">
-              Contáctanos
+              5. Derechos del Usuario
             </h3>
             <p>
-              Si tienes preguntas o comentarios sobre esta Política de Privacidad, por favor contáctanos en: privacy@footballdice.com
+              Como usuario, tienes derecho a:
+            </p>
+             <ul className="list-disc list-inside space-y-1">
+                <li><strong>Acceder a tus datos:</strong> Puedes solicitar una copia de los datos de tu perfil que hemos recopilado.</li>
+                <li><strong>Corregir tus datos:</strong> Puedes actualizar o corregir cualquier información de tu perfil que consideres incorrecta o incompleta.</li>
+                <li><strong>Eliminar tus datos:</strong> Puedes solicitar la eliminación completa de tu perfil y todos los datos asociados. Para hacerlo, contáctanos a través del correo electrónico proporcionado a continuación.</li>
+            </ul>
+          </div>
+
+          <div className="space-y-2">
+            <h3 className="text-xl font-semibold font-headline text-foreground">
+              6. Enlaces a Sitios de Terceros
+            </h3>
+            <p>
+              Nuestra aplicación puede contener enlaces a sitios web o servicios de terceros (como el sitio del juego real). No somos responsables de las prácticas de privacidad ni del contenido de esos sitios. Te recomendamos revisar las políticas de privacidad de cualquier sitio de terceros que visites.
+            </p>
+          </div>
+
+          <div className="space-y-2">
+            <h3 className="text-xl font-semibold font-headline text-foreground">
+              7. Cambios en esta Política de Privacidad
+            </h3>
+            <p>
+              Podemos actualizar nuestra Política de Privacidad de vez en cuando. Te notificaremos cualquier cambio publicando la nueva política en esta página y actualizando la fecha de "Última actualización". Te recomendamos revisar esta política periódicamente para estar al tanto de cualquier cambio.
+            </p>
+          </div>
+
+          <div className="space-y-2">
+            <h3 className="text-xl font-semibold font-headline text-foreground">
+              8. Contacto
+            </h3>
+            <p>
+              Si tienes preguntas sobre esta Política de Privacidad, puedes contactarnos a través de: soporte@footballdice.com
             </p>
           </div>
         </CardContent>
